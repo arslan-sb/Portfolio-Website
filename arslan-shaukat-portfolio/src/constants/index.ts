@@ -255,7 +255,6 @@ const testimonials: TTestimonial[] = [
     name: "Prof. Dr. Arif ur Rehman",
     designation: "Professor",
     company: "Bahria University",
-    image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKodT8NgCwEnFRC02GnO4IhYAIXymCWz2DQQ&s",
   },
   {
     testimonial:
